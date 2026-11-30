@@ -1,0 +1,358 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="1940" viewBox="0 0 1780 1940">
+  <defs>
+    <style>
+      text { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#334155" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-open-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#15803d" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrow-open-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#b91c1c" stroke-width="1.6"/>
+    </marker>
+    <marker id="msg-start" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7">
+      <circle cx="5" cy="5" r="3.5" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    </marker>
+    <marker id="msg-end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1780" height="1940" fill="#ffffff"/>
+  <rect x="0" y="0" width="1780" height="78" fill="#f8fafc"/>
+  <line x1="0" y1="78" x2="1780" y2="78" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="32" y="36" font-size="20" fill="#0f172a" font-weight="700">UML Sequence Diagram: Сквозной микросервисный конвейер (Desktop → gRPC → Cloud VLM → DXF)</text>
+  <text x="32" y="60" font-size="13.5" fill="#475569" font-weight="400">Строгая нотация OMG UML 2.5: маскирование основной надписи до облака, верхнеуровневые break, пересчёт через Брокер → CV &amp; DXF</text>
+
+<line x1="140" y1="158" x2="140" y2="1905" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<line x1="410" y1="158" x2="410" y2="1905" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<line x1="675" y1="158" x2="675" y2="1905" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<line x1="925" y1="158" x2="925" y2="1905" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<line x1="1185" y1="158" x2="1185" y2="1905" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<line x1="1450" y1="158" x2="1450" y2="1905" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<line x1="1665" y1="158" x2="1665" y2="1905" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6,5"/>
+<rect x="403" y="182" width="14" height="224" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="668" y="324" width="14" height="72" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="1178" y="434" width="14" height="514" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="1658" y="456" width="14" height="28" rx="3" fill="#d1fae5" stroke="#059669" stroke-width="1.3"/>
+<rect x="1443" y="718" width="14" height="42" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/>
+<rect x="1178" y="992" width="14" height="62" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="403" y="1070" width="14" height="68" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="668" y="1078" width="14" height="52" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="1658" y="1086" width="14" height="28" rx="3" fill="#d1fae5" stroke="#059669" stroke-width="1.3"/>
+<rect x="403" y="1154" width="14" height="68" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="668" y="1162" width="14" height="52" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="1658" y="1170" width="14" height="28" rx="3" fill="#d1fae5" stroke="#059669" stroke-width="1.3"/>
+<rect x="1178" y="1266" width="14" height="24" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="403" y="1304" width="14" height="68" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="668" y="1312" width="14" height="52" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="1658" y="1320" width="14" height="28" rx="3" fill="#d1fae5" stroke="#059669" stroke-width="1.3"/>
+<rect x="403" y="1416" width="14" height="56" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="668" y="1424" width="14" height="38" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="1178" y="1488" width="14" height="104" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="1658" y="1504" width="14" height="26" rx="3" fill="#d1fae5" stroke="#059669" stroke-width="1.3"/>
+<rect x="403" y="1610" width="14" height="68" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="668" y="1618" width="14" height="52" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="1658" y="1626" width="14" height="28" rx="3" fill="#d1fae5" stroke="#059669" stroke-width="1.3"/>
+<rect x="403" y="1694" width="14" height="68" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="668" y="1702" width="14" height="52" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="1658" y="1710" width="14" height="28" rx="3" fill="#d1fae5" stroke="#059669" stroke-width="1.3"/>
+<rect x="403" y="1816" width="14" height="54" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="668" y="1824" width="14" height="38" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="46" y="240" width="1690" height="76" rx="6" fill="#fef2f2" fill-opacity="0.24" stroke="#dc2626" stroke-width="1.5"/>
+  <path d="M 46 240 L 104 240 L 104 256 L 94 264 L 46 264 Z" fill="#dc2626"/>
+  <text x="71" y="256" font-size="11.2" fill="#ffffff" font-weight="700" text-anchor="middle">break</text>
+  <rect x="110" y="243" width="486" height="19" rx="4" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="118" y="256" font-size="10.6" fill="#0f172a" font-weight="700">[ошибка JWT/RBAC, невалидный формат ИЛИ файл превышает лимит — FR-01, NFR-04]</text>
+<rect x="1060" y="520" width="676" height="76" rx="6" fill="#e0f2fe" fill-opacity="0.24" stroke="#0284c7" stroke-width="1.5"/>
+  <path d="M 1060 520 L 1118 520 L 1118 536 L 1108 544 L 1060 544 Z" fill="#0284c7"/>
+  <text x="1085" y="536" font-size="11.2" fill="#ffffff" font-weight="700" text-anchor="middle">opt</text>
+  <rect x="1124" y="523" width="516" height="19" rx="4" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1132" y="536" font-size="10.6" fill="#0f172a" font-weight="700">[input_type == PHOTO: поиск 4 углов рамки, выпрямление и rectified_s3_key — FR-02]</text>
+<rect x="1060" y="604" width="676" height="54" rx="6" fill="#fef2f2" fill-opacity="0.24" stroke="#dc2626" stroke-width="1.5"/>
+  <path d="M 1060 604 L 1118 604 L 1118 620 L 1108 628 L 1060 628 Z" fill="#dc2626"/>
+  <text x="1085" y="620" font-size="11.2" fill="#ffffff" font-weight="700" text-anchor="middle">break</text>
+  <rect x="1124" y="607" width="498" height="19" rx="4" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1132" y="620" font-size="10.6" fill="#0f172a" font-weight="700">[input_type == PHOTO И рамка не найдена целиком → прерывание конвейера — FR-02]</text>
+<rect x="1060" y="816" width="676" height="56" rx="6" fill="#fef2f2" fill-opacity="0.24" stroke="#dc2626" stroke-width="1.5"/>
+  <path d="M 1060 816 L 1118 816 L 1118 832 L 1108 840 L 1060 840 Z" fill="#dc2626"/>
+  <text x="1085" y="832" font-size="11.2" fill="#ffffff" font-weight="700" text-anchor="middle">break</text>
+  <rect x="1124" y="819" width="602" height="19" rx="4" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1132" y="832" font-size="10.6" fill="#0f172a" font-weight="700">[сбой облачного VLM API после 3 попыток (429/5xx/timeout) → FAILED (MODEL_UNAVAILABLE) — NFR-05]</text>
+<rect x="46" y="960" width="1690" height="936" rx="6" fill="#eff6ff" fill-opacity="0.24" stroke="#1d4ed8" stroke-width="1.5"/>
+  <path d="M 46 960 L 104 960 L 104 976 L 94 984 L 46 984 Z" fill="#1d4ed8"/>
+  <text x="71" y="976" font-size="11.2" fill="#ffffff" font-weight="700" text-anchor="middle">alt</text>
+  <rect x="110" y="963" width="510" height="19" rx="4" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="118" y="976" font-size="10.6" fill="#0f172a" font-weight="700">[контуры замкнуты И ≥ 2 согласованных размеров → COMPLETED — FR-05, FR-07, FR-08]</text>
+<line x1="46" y1="1234" x2="1736" y2="1234" stroke="#1d4ed8" stroke-width="1.3" stroke-dasharray="6,4"/><rect x="56" y="1238" width="571" height="19" rx="4" fill="#ffffff" fill-opacity="0.96"/><text x="64" y="1251" font-size="10.6" fill="#b45309" font-weight="700">[else: &lt; 2 размеров, расхождение &gt; порога или дефект контура → NEEDS_REVIEW — FR-06, FR-08]</text>
+<rect x="64" y="1384" width="1654" height="498" rx="6" fill="#fffbeb" fill-opacity="0.24" stroke="#b45309" stroke-width="1.5"/>
+  <path d="M 64 1384 L 122 1384 L 122 1400 L 112 1408 L 64 1408 Z" fill="#b45309"/>
+  <text x="89" y="1400" font-size="11.2" fill="#ffffff" font-weight="700" text-anchor="middle">alt</text>
+  <rect x="128" y="1387" width="608" height="19" rx="4" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="136" y="1400" font-size="10.6" fill="#0f172a" font-weight="700">[ручная калибровка масштаба (контуры замкнуты) — пересчёт через Брокер → CV &amp; DXF — FR-06, FR-07]</text>
+<line x1="64" y1="1780" x2="1718" y2="1780" stroke="#b45309" stroke-width="1.3" stroke-dasharray="6,4"/><rect x="74" y="1784" width="443" height="19" rx="4" fill="#ffffff" fill-opacity="0.96"/><text x="82" y="1797" font-size="10.6" fill="#991b1b" font-weight="700">[else: технолог отклоняет чертёж (дефект контура / нечитаемо) — FR-06]</text>
+<g filter="url(#shadow)">
+<rect x="40.0" y="104" width="200" height="52" rx="8" fill="#3730a3"/>
+</g>
+<text x="140" y="127" font-size="12.0" fill="#ffffff" font-weight="700" text-anchor="middle">Desktop-приложение</text>
+<text x="140" y="145" font-size="10.2" fill="#e2e8f0" font-weight="500" text-anchor="middle">[Инженер · OPERATOR]</text>
+<g filter="url(#shadow)">
+<rect x="310.0" y="104" width="200" height="52" rx="8" fill="#1d4ed8"/>
+</g>
+<text x="410" y="127" font-size="12.0" fill="#ffffff" font-weight="700" text-anchor="middle">API Gateway</text>
+<text x="410" y="145" font-size="10.2" fill="#e2e8f0" font-weight="500" text-anchor="middle">[JWT / RBAC]</text>
+<g filter="url(#shadow)">
+<rect x="575.0" y="104" width="200" height="52" rx="8" fill="#1d4ed8"/>
+</g>
+<text x="675" y="127" font-size="12.0" fill="#ffffff" font-weight="700" text-anchor="middle">Job Orchestrator</text>
+<text x="675" y="145" font-size="10.2" fill="#e2e8f0" font-weight="500" text-anchor="middle">[gRPC · Статусы]</text>
+<g filter="url(#shadow)">
+<rect x="825.0" y="104" width="200" height="52" rx="8" fill="#c2410c"/>
+</g>
+<text x="925" y="127" font-size="12.0" fill="#ffffff" font-weight="700" text-anchor="middle">Брокер сообщений</text>
+<text x="925" y="145" font-size="10.2" fill="#e2e8f0" font-weight="500" text-anchor="middle">[Очередь / Retry]</text>
+<g filter="url(#shadow)">
+<rect x="1085.0" y="104" width="200" height="52" rx="8" fill="#1d4ed8"/>
+</g>
+<text x="1185" y="127" font-size="12.0" fill="#ffffff" font-weight="700" text-anchor="middle">CV &amp; DXF Service</text>
+<text x="1185" y="145" font-size="10.2" fill="#e2e8f0" font-weight="500" text-anchor="middle">[gRPC · OpenCV/ezdxf]</text>
+<g filter="url(#shadow)">
+<rect x="1350.0" y="104" width="200" height="52" rx="8" fill="#15803d"/>
+</g>
+<text x="1450" y="127" font-size="12.0" fill="#ffffff" font-weight="700" text-anchor="middle">VLM Gateway → Cloud</text>
+<text x="1450" y="145" font-size="10.2" fill="#e2e8f0" font-weight="500" text-anchor="middle">[gRPC · TLS 1.2+]</text>
+<g filter="url(#shadow)">
+<rect x="1565.0" y="104" width="200" height="52" rx="8" fill="#047857"/>
+</g>
+<text x="1665" y="127" font-size="12.0" fill="#ffffff" font-weight="700" text-anchor="middle">PostgreSQL + S3 + Audit</text>
+<text x="1665" y="145" font-size="10.2" fill="#e2e8f0" font-weight="500" text-anchor="middle">[БД / S3 / Аудит]</text>
+<line x1="140" y1="190" x2="401" y2="190" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="115.3" y="173" width="310.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="270.5" y="183.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">1. POST /api/v1/jobs (PDF/JPG/PNG, профиль) [FR-01]</text>
+<path d="M 417 204 L 444 204 L 444 221 L 420 221" fill="none" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="450" y="204.5" width="316.2" height="15.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="456" y="215.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="start">2. Проверка JWT/RBAC, MIME и лимита размера [NFR-04]</text>
+<line x1="418" y1="282" x2="1658" y2="282" stroke="#b91c1c" stroke-width="1.7" marker-end="url(#arrow-red)"/>
+  <rect x="847.7" y="265" width="380.5" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1038.0" y="275.5" font-size="10.3" fill="#b91c1c" font-weight="600" text-anchor="middle">2a. Запись отказа (AUTH / INVALID_FORMAT) в Audit (БД) [NFR-06]</text>
+<line x1="401" y1="304" x2="148" y2="304" stroke="#b91c1c" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open-red)"/>
+  <rect x="142.7" y="287" width="263.5" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="274.5" y="297.5" font-size="10.3" fill="#b91c1c" font-weight="600" text-anchor="middle">2b. 401/403/413/415 Error {code} (прервано)</text>
+<line x1="418" y1="334" x2="666" y2="334" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="480.4" y="317" width="123.1" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="327.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">3. CreateJob [gRPC]</text>
+<line x1="682" y1="354" x2="1658" y2="354" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="935.9" y="337" width="468.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1170.0" y="347.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">3a. Загрузить исходник (S3); создать job (QUEUED) + аудит (БД) [FR-09, NFR-06]</text>
+<line x1="682" y1="376" x2="916" y2="376" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="711.1" y="359" width="175.8" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="799.0" y="369.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">4. Поставить job_id в брокер</text>
+<line x1="666" y1="392" x2="418" y2="392" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="489.2" y="375" width="105.6" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="385.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">job_id (gRPC OK)</text>
+<line x1="401" y1="402" x2="148" y2="402" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="116.4" y="385" width="316.2" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="274.5" y="395.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">5. 202 Accepted {job_id, QUEUED} (≤ 500 мс) [NFR-03]</text>
+<line x1="932" y1="438" x2="1176" y2="438" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="951.5" y="421" width="205.0" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1054.0" y="431.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">6. Доставить задачу (Claim-Check)</text>
+<line x1="1192" y1="460" x2="1656" y2="460" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="1271.8" y="443" width="304.5" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1424.0" y="453.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">7. Статус PROCESSING (БД); запросить исходник (S3)</text>
+<line x1="1656" y1="482" x2="1194" y2="482" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="1322.5" y="465" width="205.0" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1425.0" y="475.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">Исходный файл (PDF / скан / фото)</text>
+<path d="M 1192 494 L 1219 494 L 1219 511 L 1195 511" fill="none" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="1225" y="494.5" width="322.0" height="15.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1231" y="505.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="start">7a. Растрирование PDF / очистка шума и deskew [FR-02]</text>
+<path d="M 1192 550 L 1219 550 L 1219 567 L 1195 567" fill="none" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="1225" y="550.5" width="351.3" height="15.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1231" y="561.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="start">8. Поиск 4 углов рамки и перспективное выпрямление [FR-02]</text>
+<line x1="1192" y1="586" x2="1658" y2="586" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="1243.5" y="569" width="363.0" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1425.0" y="579.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">8a. Если рамка найдена: сохранить rectified_s3_key (S3 + БД)</text>
+<line x1="1192" y1="646" x2="1658" y2="646" stroke="#b91c1c" stroke-width="1.7" marker-end="url(#arrow-red)"/>
+  <rect x="1246.4" y="629" width="357.1" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1425.0" y="639.5" font-size="10.3" fill="#b91c1c" font-weight="600" text-anchor="middle">8b. Статус FAILED (FRAME_NOT_FOUND) + аудит (БД); остановка</text>
+<path d="M 1192 672 L 1219 672 L 1219 689 L 1195 689" fill="none" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="1225" y="672.5" width="491.7" height="15.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1231" y="683.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="start">9. Маскирование основной надписи (штампа ЕСКД) + сохранение masked_s3_key [NFR-02]</text>
+<line x1="1192" y1="726" x2="1441" y2="726" stroke="#15803d" stroke-width="1.7" marker-end="url(#arrow-green)"/>
+  <rect x="1193.5" y="709" width="246.0" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1316.5" y="719.5" font-size="10.3" fill="#15803d" font-weight="600" text-anchor="middle">9a. AnalyzeDrawing(masked_s3_key) [gRPC]</text>
+<path d="M 1457 732 L 1484 732 L 1484 749 L 1460 749" fill="none" stroke="#15803d" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="1490" y="732.5" width="234.3" height="15.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1496" y="743.5" font-size="10.3" fill="#15803d" font-weight="600" text-anchor="start">OpenAI / Qwen-VL (TLS 1.2+, retry ≤ 3)</text>
+<line x1="1441" y1="760" x2="1194" y2="760" stroke="#15803d" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open-green)"/>
+  <rect x="1200.3" y="743" width="234.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1317.5" y="753.5" font-size="10.3" fill="#15803d" font-weight="600" text-anchor="middle">Маска контура + список размеров (JSON)</text>
+<line x1="1192" y1="860" x2="1658" y2="860" stroke="#b91c1c" stroke-width="1.7" marker-end="url(#arrow-red)"/>
+  <rect x="1249.3" y="843" width="351.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1425.0" y="853.5" font-size="10.3" fill="#b91c1c" font-weight="600" text-anchor="middle">9b. retry_count=3; FAILED (MODEL_UNAVAILABLE) + аудит (БД)</text>
+<path d="M 1192 896 L 1219 896 L 1219 913 L 1195 913" fill="none" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="1225" y="896.5" width="427.3" height="15.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1231" y="907.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="start">10. OpenCV: LINE/ARC/CIRCLE/LWPOLYLINE, замкнутость OUTER/INNER [FR-04]</text>
+<path d="M 1192 996 L 1219 996 L 1219 1013 L 1195 1013" fill="none" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="1225" y="996.5" width="485.8" height="15.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1231" y="1007.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="start">11a. Расчёт масштаба (≥ 2 разм.) и генерация DXF (ezdxf: OUTER/INNER, мм) [FR-07]</text>
+<line x1="1192" y1="1040" x2="1658" y2="1040" stroke="#1d4ed8" stroke-width="1.7" marker-end="url(#arrow-blue)"/>
+  <rect x="1187.9" y="1023" width="474.1" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1425.0" y="1033.5" font-size="10.3" fill="#1d4ed8" font-weight="600" text-anchor="middle">12a. Сохранить DXF, превью, raw_contours (S3); COMPLETED + размеры + аудит (БД)</text>
+<line x1="140" y1="1078" x2="401" y2="1078" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="121.2" y="1061" width="298.6" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="270.5" y="1071.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">13a. GET /api/v1/jobs/{id} (предпросмотр) [FR-08]</text>
+<line x1="418" y1="1088" x2="666" y2="1088" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="498.0" y="1071" width="88.0" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="1081.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">GetJob [gRPC]</text>
+<line x1="682" y1="1092" x2="1656" y2="1092" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="1034.3" y="1075" width="269.4" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1169.0" y="1085.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">Запросить статус, размеры (БД) и превью (S3)</text>
+<line x1="1656" y1="1112" x2="684" y2="1112" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="1082.1" y="1095" width="175.8" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1170.0" y="1105.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">Метаданные, размеры + превью</text>
+<line x1="666" y1="1124" x2="418" y2="1124" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="483.4" y="1107" width="117.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="1117.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">JobResponse [gRPC]</text>
+<line x1="401" y1="1134" x2="148" y2="1134" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="154.4" y="1117" width="240.1" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="274.5" y="1127.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">200 OK {COMPLETED, preview, dimensions}</text>
+<line x1="140" y1="1162" x2="401" y2="1162" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="112.4" y="1145" width="316.2" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="270.5" y="1155.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">14a. GET /api/v1/jobs/{id}/dxf (скачать DXF) [FR-07]</text>
+<line x1="418" y1="1172" x2="666" y2="1172" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="498.0" y="1155" width="88.0" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="1165.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">GetDxf [gRPC]</text>
+<line x1="682" y1="1176" x2="1656" y2="1176" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="990.4" y="1159" width="357.1" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1169.0" y="1169.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">Записать выгрузку в аудит (БД); запросить DXF (S3) [NFR-06]</text>
+<line x1="1656" y1="1196" x2="684" y2="1196" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="1082.1" y="1179" width="175.8" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1170.0" y="1189.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">Файл .dxf (OUTER, INNER, мм)</text>
+<line x1="666" y1="1208" x2="418" y2="1208" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="489.2" y="1191" width="105.6" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="1201.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">DxfStream [gRPC]</text>
+<line x1="401" y1="1218" x2="148" y2="1218" stroke="#15803d" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open-green)"/>
+  <rect x="163.2" y="1201" width="222.6" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="274.5" y="1211.5" font-size="10.3" fill="#15803d" font-weight="600" text-anchor="middle">200 OK (файл .dxf: OUTER, INNER, мм)</text>
+<line x1="1192" y1="1276" x2="1658" y2="1276" stroke="#b45309" stroke-width="1.7" marker-end="url(#arrow-amber)"/>
+  <rect x="1152.8" y="1259" width="544.4" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1425.0" y="1269.5" font-size="10.3" fill="#b45309" font-weight="600" text-anchor="middle">11b. Сохранить превью и raw_contours (S3); NEEDS_REVIEW (SCALE_UNVERIFIED / дефект) + аудит</text>
+<line x1="140" y1="1312" x2="401" y2="1312" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="121.2" y="1295" width="298.6" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="270.5" y="1305.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">12b. GET /api/v1/jobs/{id} (предпросмотр) [FR-08]</text>
+<line x1="418" y1="1322" x2="666" y2="1322" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="498.0" y="1305" width="88.0" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="1315.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">GetJob [gRPC]</text>
+<line x1="682" y1="1326" x2="1656" y2="1326" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="1013.8" y="1309" width="310.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1169.0" y="1319.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">Запросить статус, предупреждения (БД) и превью (S3)</text>
+<line x1="1656" y1="1346" x2="684" y2="1346" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="1035.3" y="1329" width="269.4" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1170.0" y="1339.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">Статус NEEDS_REVIEW, предупреждения + превью</text>
+<line x1="666" y1="1358" x2="418" y2="1358" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="483.4" y="1341" width="117.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="1351.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">JobResponse [gRPC]</text>
+<line x1="401" y1="1368" x2="148" y2="1368" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="151.5" y="1351" width="246.0" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="274.5" y="1361.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">200 OK {NEEDS_REVIEW, warnings, preview}</text>
+<line x1="140" y1="1424" x2="401" y2="1424" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="106.6" y="1407" width="327.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="270.5" y="1417.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">13b. POST /api/v1/jobs/{id}/calibrate (опорный размер)</text>
+<line x1="418" y1="1436" x2="666" y2="1436" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="480.4" y="1419" width="123.1" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="1429.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">CalibrateJob [gRPC]</text>
+<line x1="682" y1="1446" x2="916" y2="1446" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="678.9" y="1429" width="240.1" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="799.0" y="1439.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">14b. Задача пересчёта (MANUAL_OVERRIDE)</text>
+<line x1="666" y1="1458" x2="418" y2="1458" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="506.8" y="1441" width="70.5" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="1451.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">Ack [gRPC]</text>
+<line x1="401" y1="1466" x2="148" y2="1466" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="157.4" y="1449" width="234.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="274.5" y="1459.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">202 Accepted {status: QUEUED} [NFR-03]</text>
+<line x1="932" y1="1492" x2="1176" y2="1492" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="957.3" y="1475" width="193.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1054.0" y="1485.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">15b. Доставить задачу пересчёта</text>
+<line x1="1192" y1="1510" x2="1656" y2="1510" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="1303.9" y="1493" width="240.1" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1424.0" y="1503.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">16b. Запросить raw_contours_s3_key (S3)</text>
+<line x1="1656" y1="1528" x2="1194" y2="1528" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="1322.5" y="1511" width="205.0" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1425.0" y="1521.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">Пиксельные контуры (raw_contours)</text>
+<path d="M 1192 1540 L 1219 1540 L 1219 1557 L 1195 1557" fill="none" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="1225" y="1540.5" width="351.3" height="15.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1231" y="1551.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="start">16c. Пересчёт DXF в мм и обновление превью (ezdxf) [FR-07]</text>
+<line x1="1192" y1="1584" x2="1658" y2="1584" stroke="#1d4ed8" stroke-width="1.7" marker-end="url(#arrow-blue)"/>
+  <rect x="1190.8" y="1567" width="468.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1425.0" y="1577.5" font-size="10.3" fill="#1d4ed8" font-weight="600" text-anchor="middle">17b. Сохранить DXF и превью (S3); COMPLETED (scale_verified=true) + аудит (БД)</text>
+<line x1="140" y1="1618" x2="401" y2="1618" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="112.4" y="1601" width="316.2" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="270.5" y="1611.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">18b. GET /api/v1/jobs/{id} (контроль превью) [FR-08]</text>
+<line x1="418" y1="1628" x2="666" y2="1628" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="498.0" y="1611" width="88.0" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="1621.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">GetJob [gRPC]</text>
+<line x1="682" y1="1632" x2="1656" y2="1632" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="1025.5" y="1615" width="286.9" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1169.0" y="1625.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">Запросить обновлённый статус (БД) и превью (S3)</text>
+<line x1="1656" y1="1652" x2="684" y2="1652" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="1055.8" y="1635" width="228.4" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1170.0" y="1645.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">Статус COMPLETED + обновлённое превью</text>
+<line x1="666" y1="1664" x2="418" y2="1664" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="483.4" y="1647" width="117.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="1657.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">JobResponse [gRPC]</text>
+<line x1="401" y1="1674" x2="148" y2="1674" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="166.1" y="1657" width="216.8" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="274.5" y="1667.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">200 OK {COMPLETED, updated preview}</text>
+<line x1="140" y1="1702" x2="401" y2="1702" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="153.4" y="1685" width="234.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="270.5" y="1695.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">19b. GET /api/v1/jobs/{id}/dxf [FR-07]</text>
+<line x1="418" y1="1712" x2="666" y2="1712" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="498.0" y="1695" width="88.0" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="1705.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">GetDxf [gRPC]</text>
+<line x1="682" y1="1716" x2="1656" y2="1716" stroke="#1e293b" stroke-width="1.7" marker-end="url(#arrow)"/>
+  <rect x="990.4" y="1699" width="357.1" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1169.0" y="1709.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">Записать выгрузку в аудит (БД); запросить DXF (S3) [NFR-06]</text>
+<line x1="1656" y1="1736" x2="684" y2="1736" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="1082.1" y="1719" width="175.8" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1170.0" y="1729.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">Пересчитанный файл .dxf (мм)</text>
+<line x1="666" y1="1748" x2="418" y2="1748" stroke="#1e293b" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="489.2" y="1731" width="105.6" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="1741.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="middle">DxfStream [gRPC]</text>
+<line x1="401" y1="1758" x2="148" y2="1758" stroke="#15803d" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open-green)"/>
+  <rect x="177.8" y="1741" width="193.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="274.5" y="1751.5" font-size="10.3" fill="#15803d" font-weight="600" text-anchor="middle">200 OK (пересчитанный .dxf, мм)</text>
+<line x1="140" y1="1824" x2="401" y2="1824" stroke="#b91c1c" stroke-width="1.7" marker-end="url(#arrow-red)"/>
+  <rect x="112.4" y="1807" width="316.2" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="270.5" y="1817.5" font-size="10.3" fill="#b91c1c" font-weight="600" text-anchor="middle">20b. POST /api/v1/jobs/{id}/reject (причина) [FR-06]</text>
+<line x1="418" y1="1836" x2="666" y2="1836" stroke="#b91c1c" stroke-width="1.7" marker-end="url(#arrow-red)"/>
+  <rect x="489.2" y="1819" width="105.6" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="1829.5" font-size="10.3" fill="#b91c1c" font-weight="600" text-anchor="middle">RejectJob [gRPC]</text>
+<line x1="682" y1="1844" x2="1658" y2="1844" stroke="#b91c1c" stroke-width="1.7" marker-end="url(#arrow-red)"/>
+  <rect x="1014.8" y="1827" width="310.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1170.0" y="1837.5" font-size="10.3" fill="#b91c1c" font-weight="600" text-anchor="middle">21b. Статус REJECTED + запись в аудит (БД) [NFR-06]</text>
+<line x1="666" y1="1858" x2="418" y2="1858" stroke="#b91c1c" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open-red)"/>
+  <rect x="506.8" y="1841" width="70.5" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="542.0" y="1851.5" font-size="10.3" fill="#b91c1c" font-weight="600" text-anchor="middle">Ack [gRPC]</text>
+<line x1="401" y1="1866" x2="148" y2="1866" stroke="#b91c1c" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open-red)"/>
+  <rect x="128.1" y="1849" width="292.8" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="274.5" y="1859.5" font-size="10.3" fill="#b91c1c" font-weight="600" text-anchor="middle">22b. 200 OK {status: REJECTED} (DXF не выдаётся)</text>
+</svg>

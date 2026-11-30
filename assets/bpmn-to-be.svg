@@ -40,21 +40,21 @@
   <rect x="0" y="0" width="1860" height="960" fill="#ffffff"/>
   <rect x="0" y="0" width="1860" height="78" fill="#f8fafc"/>
   <line x1="0" y1="78" x2="1860" y2="78" stroke="#e2e8f0" stroke-width="1.5"/>
-  <text x="32" y="36" font-size="20" fill="#0f172a" font-weight="700">BPMN 2.0 (TO-BE): Целевой процесс с системой автоматического построения контуров</text>
-  <text x="32" y="60" font-size="13.5" fill="#475569" font-weight="400">Строгое разделение каналов (Web UI vs REST API CAM/MES), Message End Event для API, шлюз «Контур ОК?» на контроле перед ЧПУ</text>
+  <text x="32" y="36" font-size="20" fill="#0f172a" font-weight="700">BPMN 2.0 (TO-BE): Целевой процесс (Desktop-приложение + микросервисы + облачные VLM API)</text>
+  <text x="32" y="60" font-size="13.5" fill="#475569" font-weight="400">Строгое разделение каналов (Desktop vs REST API CAM/MES) на ошибке и успехе, маскирование штампа, контроль «Контур ОК?»</text>
 
 <rect x="34" y="96" width="1792" height="58" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
   <text x="930.0" y="120.0" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="middle">Внешняя CAM / MES-система (внешний пул · программная интеграция по REST API)</text>
-  <text x="930.0" y="139.0" font-size="11" fill="#475569" font-weight="500" text-anchor="middle">Отправляет пакеты чертежей (FR-09) и получает готовые DXF + JSON или коды ошибок без ручного UI-контроля</text>
+  <text x="930.0" y="139.0" font-size="11" fill="#475569" font-weight="500" text-anchor="middle">Отправляет пакеты чертежей (FR-09) и получает готовые DXF + JSON или коды ошибок без ручного контроля в Desktop</text>
 <rect x="34" y="210" width="1792" height="680" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
   <rect x="34" y="210" width="38" height="680" fill="#1e293b"/>
   <text x="58" y="550.0" font-size="12.5" fill="#ffffff" font-weight="700" text-anchor="middle" transform="rotate(-90 58 550.0)">Подготовка DXF-контура для раскроя (TO-BE)</text>
   <rect x="72" y="210" width="1754" height="256" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
   <rect x="72" y="210" width="36" height="256" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
-  <text x="95" y="338.0" font-size="11.3" fill="#0f172a" font-weight="700" text-anchor="middle" transform="rotate(-90 95 338.0)">Инженер-технолог (Web UI)</text>
+  <text x="95" y="338.0" font-size="11.3" fill="#0f172a" font-weight="700" text-anchor="middle" transform="rotate(-90 95 338.0)">Инженер-технолог (Desktop)</text>
   <rect x="72" y="466" width="1754" height="282" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
   <rect x="72" y="466" width="36" height="282" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
-  <text x="95" y="607.0" font-size="11.3" fill="#0f172a" font-weight="700" text-anchor="middle" transform="rotate(-90 95 607.0)">Система построения контуров</text>
+  <text x="95" y="607.0" font-size="11.3" fill="#0f172a" font-weight="700" text-anchor="middle" transform="rotate(-90 95 607.0)">Микросервисы (gRPC + Cloud VLM)</text>
   <rect x="72" y="748" width="1754" height="142" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
   <rect x="72" y="748" width="36" height="142" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
   <text x="95" y="819.0" font-size="11.3" fill="#0f172a" font-weight="700" text-anchor="middle" transform="rotate(-90 95 819.0)">Участок раскроя ЧПУ</text>
@@ -62,17 +62,17 @@
   <text x="178" y="359.0" font-size="10.4" fill="#1e293b" font-weight="600" text-anchor="middle">Чертёж / пакет</text>
   <text x="178" y="372.0" font-size="10.4" fill="#1e293b" font-weight="600" text-anchor="middle">(PDF/JPG/PNG)</text>
 <g filter="url(#shadow)">
-  <rect x="252" y="290" width="174" height="74" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <rect x="252" y="290" width="176" height="74" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
   </g>
   <circle cx="265" cy="301" r="3.4" fill="none" stroke="#334155" stroke-width="1.4"/>
   <path d="M 259.5 310.5 Q 265 305 270.5 310.5" fill="none" stroke="#334155" stroke-width="1.4"/>
-  <text x="343.0" y="312.0" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">Загрузить файл(ы) в</text>
-  <text x="343.0" y="325.8" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">Web UI и задать флаг</text>
-  <text x="343.0" y="339.6" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">local_only</text>
-  <text x="339.0" y="357" font-size="9.4" fill="#0369a1" font-weight="700" text-anchor="middle">FR-01, FR-09 · NFR-02</text>
+  <text x="344.0" y="312.0" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">Открыть файл(ы) в</text>
+  <text x="344.0" y="325.8" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">Desktop и запустить</text>
+  <text x="344.0" y="339.6" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">обработку</text>
+  <text x="340.0" y="357" font-size="9.4" fill="#0369a1" font-weight="700" text-anchor="middle">FR-01, FR-09</text>
 <circle cx="560" cy="326" r="18" fill="#fef2f2" stroke="#b91c1c" stroke-width="4.2"/>
-  <text x="560" y="287.0" font-size="10.3" fill="#b91c1c" font-weight="700" text-anchor="middle">Отказ: заменить файл,</text>
-  <text x="560" y="299.6" font-size="10.3" fill="#b91c1c" font-weight="700" text-anchor="middle">рамку или профиль</text>
+  <text x="560" y="287.0" font-size="10.3" fill="#b91c1c" font-weight="700" text-anchor="middle">Отказ: заменить файл</text>
+  <text x="560" y="299.6" font-size="10.3" fill="#b91c1c" font-weight="700" text-anchor="middle">или переснять рамку</text>
 <g filter="url(#shadow)">
   <rect x="832" y="296" width="174" height="74" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
   </g>
@@ -115,7 +115,7 @@
   <path d="M 1559.5 342.5 Q 1565 337 1570.5 342.5" fill="none" stroke="#334155" stroke-width="1.4"/>
   <text x="1624.0" y="345.0" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">Визуальный</text>
   <text x="1624.0" y="358.8" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">контроль DXF</text>
-  <text x="1624.0" y="372.6" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">и скачивание</text>
+  <text x="1624.0" y="372.6" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">и сохранение</text>
   <text x="1620.0" y="391" font-size="9.4" fill="#0369a1" font-weight="700" text-anchor="middle">FR-08</text>
 <g filter="url(#shadow)">
   <polygon points="1752,340 1772,360 1752,380 1732,360" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
@@ -151,8 +151,8 @@
   <circle cx="278" cy="532" r="4.5" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="2.4,1.4"/>
   <circle cx="278" cy="532" r="1.6" fill="#2563eb"/>
   <text x="363.0" y="545.0" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">Валидация формата,</text>
-  <text x="363.0" y="558.8" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">политики local_only,</text>
-  <text x="363.0" y="572.6" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">deskew и рамка фото</text>
+  <text x="363.0" y="558.8" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">deskew, рамка фото и</text>
+  <text x="363.0" y="572.6" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">маскирование штампа</text>
   <text x="359.0" y="595" font-size="9.4" fill="#0369a1" font-weight="700" text-anchor="middle">FR-01, FR-02 · NFR-02</text>
 <g filter="url(#shadow)">
   <polygon points="504,540 524,560 504,580 484,560" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
@@ -186,8 +186,8 @@
   <circle cx="590" cy="612" r="4.5" fill="none" stroke="#16a34a" stroke-width="1.4" stroke-dasharray="2.4,1.4"/>
   <circle cx="590" cy="612" r="1.6" fill="#16a34a"/>
   <text x="678.0" y="625.0" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">Семантика вида и чтение</text>
-  <text x="678.0" y="638.8" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">размеров (Cloud VLM API</text>
-  <text x="678.0" y="652.6" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">или Local GPU)</text>
+  <text x="678.0" y="638.8" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">размеров через облачный</text>
+  <text x="678.0" y="652.6" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">VLM API (OpenAI / Qwen-VL)</text>
   <text x="674.0" y="675" font-size="9.4" fill="#0369a1" font-weight="700" text-anchor="middle">FR-03, FR-05 · NFR-02</text>
 <g filter="url(#shadow)">
   <rect x="796" y="598" width="182" height="84" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
@@ -263,13 +263,13 @@
   <rect x="153.0" y="170.0" width="114.0" height="15" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
   <text x="210" y="181.0" font-size="10" fill="#334155" font-weight="700" text-anchor="middle">Пакет по REST API</text>
 <path d="M 784 497 L 784 156" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="6,4" marker-start="url(#msg-start)" marker-end="url(#msg-end)"/>
-  <rect x="792.0" y="170.0" width="168.0" height="15" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
-  <text x="876" y="181.0" font-size="10" fill="#b91c1c" font-weight="700" text-anchor="middle">Код ошибки (415/422/FRAME)</text>
+  <rect x="794.0" y="170.0" width="156.0" height="15" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="872" y="181.0" font-size="10" fill="#b91c1c" font-weight="700" text-anchor="middle">Код ошибки (415 / FRAME)</text>
 <path d="M 1494 484 L 1494 156" fill="none" stroke="#15803d" stroke-width="1.6" stroke-dasharray="6,4" marker-start="url(#msg-start)" marker-end="url(#msg-end)"/>
   <rect x="1505.0" y="170.0" width="138.0" height="15" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
   <text x="1574" y="181.0" font-size="10" fill="#15803d" font-weight="700" text-anchor="middle">DXF + JSON (REST API)</text>
 <path d="M 196 326 L 250 326" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#arrow)"/>
-<path d="M 339 364 L 339 434 L 218 434 L 218 540" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M 340 364 L 340 434 L 218 434 L 218 540" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#arrow)"/>
 <path d="M 166 560 L 198 560" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#arrow)"/>
 <path d="M 236 560 L 262 560" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#arrow)"/>
 <path d="M 454 560 L 482 560" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#arrow)"/>
@@ -281,8 +281,8 @@
   <rect x="734.0" y="492.0" width="30.0" height="15" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
   <text x="749" y="503.0" font-size="10" fill="#b91c1c" font-weight="700" text-anchor="middle">API</text>
 <path d="M 716 499 L 716 396 L 560 396 L 560 348" fill="none" stroke="#b91c1c" stroke-width="1.7" marker-end="url(#arrow-red)"/>
-  <rect x="616.0" y="374.0" width="48.0" height="15" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
-  <text x="640" y="385.0" font-size="10" fill="#b91c1c" font-weight="700" text-anchor="middle">Web UI</text>
+  <rect x="613.0" y="374.0" width="54.0" height="15" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="640" y="385.0" font-size="10" fill="#b91c1c" font-weight="700" text-anchor="middle">Desktop</text>
 <path d="M 504 581 L 504 640 L 574 640" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#arrow)"/>
   <rect x="520.0" y="616.0" width="24.0" height="15" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
   <text x="532" y="627.0" font-size="10" fill="#334155" font-weight="700" text-anchor="middle">Да</text>
@@ -313,8 +313,8 @@
   <rect x="1516.0" y="556.0" width="60.0" height="15" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
   <text x="1546" y="567.0" font-size="10" fill="#15803d" font-weight="700" text-anchor="middle">REST API</text>
 <path d="M 1610 611 L 1620 611 L 1620 400" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#arrow)"/>
-  <rect x="1626.0" y="486.0" width="48.0" height="15" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
-  <text x="1650" y="497.0" font-size="10" fill="#334155" font-weight="700" text-anchor="middle">Web UI</text>
+  <rect x="1623.0" y="486.0" width="54.0" height="15" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="1650" y="497.0" font-size="10" fill="#334155" font-weight="700" text-anchor="middle">Desktop</text>
 <path d="M 1688 360 L 1730 360" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#arrow)"/>
 <path d="M 1752 340 L 1752 304 L 1604 304 L 1604 284" fill="none" stroke="#b91c1c" stroke-width="1.7" marker-end="url(#arrow-red)"/>
   <rect x="1671.0" y="284.0" width="30.0" height="15" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
@@ -328,8 +328,8 @@
 <path d="M 1546 818 L 1650 818" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#arrow)"/>
 <rect x="34" y="904" width="1792" height="44" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
 <rect x="52" y="917" width="18" height="18" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
-<text x="78" y="930" font-size="11.2" fill="#1e3a8a" font-weight="700">Автоматический этап (CV/DXF)</text>
-<rect x="275" y="917" width="18" height="18" rx="4" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
-<text x="301" y="930" font-size="11.2" fill="#166534" font-weight="700">Гибридный ML/VLM (Cloud/Local)</text>
-<text x="530" y="930" font-size="11.2" fill="#1e293b">Итог перехода: каналы Web UI и REST API строго разведены; спорные случаи идут в калибровку или отклонение; шлюз «Контур ОК?» защищает ЧПУ.</text>
+<text x="78" y="930" font-size="11.2" fill="#1e3a8a" font-weight="700">Микросервисный этап (CV/DXF)</text>
+<rect x="285" y="917" width="18" height="18" rx="4" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+<text x="311" y="930" font-size="11.2" fill="#166534" font-weight="700">Облачный VLM API (после маскирования штампа)</text>
+<text x="612" y="930" font-size="11.2" fill="#1e293b">Итог перехода: каналы Desktop и REST API разведены; штамп маскируется до облака; шлюз «Контур ОК?» защищает ЧПУ.</text>
 </svg>

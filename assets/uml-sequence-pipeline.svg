@@ -41,7 +41,7 @@
   <rect x="0" y="0" width="1780" height="78" fill="#f8fafc"/>
   <line x1="0" y1="78" x2="1780" y2="78" stroke="#e2e8f0" stroke-width="1.5"/>
   <text x="32" y="36" font-size="20" fill="#0f172a" font-weight="700">UML Sequence Diagram: Сквозной микросервисный конвейер (Desktop → gRPC → Cloud VLM → DXF)</text>
-  <text x="32" y="60" font-size="13.5" fill="#475569" font-weight="400">Строгая нотация OMG UML 2.5: маскирование основной надписи до облака, верхнеуровневые break, пересчёт через Брокер → CV &amp; DXF</text>
+  <text x="32" y="60" font-size="13.5" fill="#475569" font-weight="400">Строгая нотация OMG UML 2.5: политика маскирования штампа (alt), верхнеуровневые break, пересчёт через Брокер → CV &amp; DXF</text>
 
 <line x1="140" y1="158" x2="140" y2="1905" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6,5"/>
 <line x1="410" y1="158" x2="410" y2="1905" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6,5"/>
@@ -54,7 +54,7 @@
 <rect x="668" y="324" width="14" height="72" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
 <rect x="1178" y="434" width="14" height="514" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
 <rect x="1658" y="456" width="14" height="28" rx="3" fill="#d1fae5" stroke="#059669" stroke-width="1.3"/>
-<rect x="1443" y="718" width="14" height="42" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/>
+<rect x="1443" y="754" width="14" height="44" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.3"/>
 <rect x="1178" y="992" width="14" height="62" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
 <rect x="403" y="1070" width="14" height="68" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
 <rect x="668" y="1078" width="14" height="52" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
@@ -93,6 +93,14 @@
   <text x="1085" y="620" font-size="11.2" fill="#ffffff" font-weight="700" text-anchor="middle">break</text>
   <rect x="1124" y="607" width="498" height="19" rx="4" fill="#ffffff" fill-opacity="0.96"/>
   <text x="1132" y="620" font-size="10.6" fill="#0f172a" font-weight="700">[input_type == PHOTO И рамка не найдена целиком → прерывание конвейера — FR-02]</text>
+<rect x="1060" y="662" width="676" height="76" rx="6" fill="#e0f2fe" fill-opacity="0.24" stroke="#0284c7" stroke-width="1.5"/>
+  <path d="M 1060 662 L 1118 662 L 1118 678 L 1108 686 L 1060 686 Z" fill="#0284c7"/>
+  <text x="1085" y="678" font-size="11.2" fill="#ffffff" font-weight="700" text-anchor="middle">alt</text>
+  <rect x="1124" y="665" width="380" height="18" rx="4" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1132" y="677.5" font-size="10.2" fill="#0f172a" font-weight="700">[mask_title_block == true (по умолчанию) — FR-02, NFR-02]</text>
+<line x1="1060" y1="714" x2="1736" y2="714" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <rect x="1070" y="717.5" width="656" height="17.5" rx="4" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1078" y="729.5" font-size="9.8" fill="#0369a1" font-weight="700">[else: mask_title_block == false (ADMIN) — пропуск, image_s3_key = rectified|source, audit: title_block_masked=false]</text>
 <rect x="1060" y="816" width="676" height="56" rx="6" fill="#fef2f2" fill-opacity="0.24" stroke="#dc2626" stroke-width="1.5"/>
   <path d="M 1060 816 L 1118 816 L 1118 832 L 1108 840 L 1060 840 Z" fill="#dc2626"/>
   <text x="1085" y="832" font-size="11.2" fill="#ffffff" font-weight="700" text-anchor="middle">break</text>
@@ -193,18 +201,18 @@
 <line x1="1192" y1="646" x2="1658" y2="646" stroke="#b91c1c" stroke-width="1.7" marker-end="url(#arrow-red)"/>
   <rect x="1246.4" y="629" width="357.1" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
   <text x="1425.0" y="639.5" font-size="10.3" fill="#b91c1c" font-weight="600" text-anchor="middle">8b. Статус FAILED (FRAME_NOT_FOUND) + аудит (БД); остановка</text>
-<path d="M 1192 672 L 1219 672 L 1219 689 L 1195 689" fill="none" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow)"/>
-  <rect x="1225" y="672.5" width="491.7" height="15.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
-  <text x="1231" y="683.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="start">9. Маскирование основной надписи (штампа ЕСКД) + сохранение masked_s3_key [NFR-02]</text>
-<line x1="1192" y1="726" x2="1441" y2="726" stroke="#15803d" stroke-width="1.7" marker-end="url(#arrow-green)"/>
-  <rect x="1193.5" y="709" width="246.0" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
-  <text x="1316.5" y="719.5" font-size="10.3" fill="#15803d" font-weight="600" text-anchor="middle">9a. AnalyzeDrawing(masked_s3_key) [gRPC]</text>
-<path d="M 1457 732 L 1484 732 L 1484 749 L 1460 749" fill="none" stroke="#15803d" stroke-width="1.6" marker-end="url(#arrow)"/>
-  <rect x="1490" y="732.5" width="234.3" height="15.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
-  <text x="1496" y="743.5" font-size="10.3" fill="#15803d" font-weight="600" text-anchor="start">OpenAI / Qwen-VL (TLS 1.2+, retry ≤ 3)</text>
-<line x1="1441" y1="760" x2="1194" y2="760" stroke="#15803d" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open-green)"/>
-  <rect x="1200.3" y="743" width="234.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
-  <text x="1317.5" y="753.5" font-size="10.3" fill="#15803d" font-weight="600" text-anchor="middle">Маска контура + список размеров (JSON)</text>
+<path d="M 1192 691 L 1219 691 L 1219 706 L 1195 706" fill="none" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="1225" y="691" width="504.0" height="15.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1231" y="702" font-size="10.1" fill="#1e293b" font-weight="600" text-anchor="start">9. Маскирование штампа ЕСКД → image_s3_key = masked_s3_key (S3 + БД) [NFR-02]</text>
+<line x1="1192" y1="762" x2="1441" y2="762" stroke="#15803d" stroke-width="1.7" marker-end="url(#arrow-green)"/>
+  <rect x="1193.5" y="745" width="246.0" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1316.5" y="755.5" font-size="10.2" fill="#15803d" font-weight="600" text-anchor="middle">9a. AnalyzeDrawing(image_s3_key) [gRPC]</text>
+<path d="M 1457 768 L 1484 768 L 1484 785 L 1460 785" fill="none" stroke="#15803d" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="1490" y="768.5" width="234.3" height="15.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1496" y="779.5" font-size="10.3" fill="#15803d" font-weight="600" text-anchor="start">OpenAI / Qwen-VL (TLS 1.2+, retry ≤ 3)</text>
+<line x1="1441" y1="796" x2="1194" y2="796" stroke="#15803d" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrow-open-green)"/>
+  <rect x="1200.3" y="779" width="234.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1317.5" y="789.5" font-size="10.3" fill="#15803d" font-weight="600" text-anchor="middle">Маска контура + список размеров (JSON)</text>
 <line x1="1192" y1="860" x2="1658" y2="860" stroke="#b91c1c" stroke-width="1.7" marker-end="url(#arrow-red)"/>
   <rect x="1249.3" y="843" width="351.3" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
   <text x="1425.0" y="853.5" font-size="10.3" fill="#b91c1c" font-weight="600" text-anchor="middle">9b. retry_count=3; FAILED (MODEL_UNAVAILABLE) + аудит (БД)</text>
@@ -212,8 +220,8 @@
   <rect x="1225" y="896.5" width="427.3" height="15.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
   <text x="1231" y="907.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="start">10. OpenCV: LINE/ARC/CIRCLE/LWPOLYLINE, замкнутость OUTER/INNER [FR-04]</text>
 <path d="M 1192 996 L 1219 996 L 1219 1013 L 1195 1013" fill="none" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow)"/>
-  <rect x="1225" y="996.5" width="485.8" height="15.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
-  <text x="1231" y="1007.5" font-size="10.3" fill="#1e293b" font-weight="600" text-anchor="start">11a. Расчёт масштаба (≥ 2 разм.) и генерация DXF (ezdxf: OUTER/INNER, мм) [FR-07]</text>
+  <rect x="1225" y="996.5" width="490.0" height="15.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1231" y="1007.5" font-size="10.0" fill="#1e293b" font-weight="600" text-anchor="start">11a. Расчёт масштаба (≥ 2 согл. разм.) и генерация DXF (ezdxf: OUTER/INNER, мм) [FR-07]</text>
 <line x1="1192" y1="1040" x2="1658" y2="1040" stroke="#1d4ed8" stroke-width="1.7" marker-end="url(#arrow-blue)"/>
   <rect x="1187.9" y="1023" width="474.1" height="14.5" rx="3" fill="#ffffff" fill-opacity="0.96"/>
   <text x="1425.0" y="1033.5" font-size="10.3" fill="#1d4ed8" font-weight="600" text-anchor="middle">12a. Сохранить DXF, превью, raw_contours (S3); COMPLETED + размеры + аудит (БД)</text>

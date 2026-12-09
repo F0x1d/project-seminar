@@ -150,9 +150,9 @@
   </g>
   <circle cx="278" cy="532" r="4.5" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="2.4,1.4"/>
   <circle cx="278" cy="532" r="1.6" fill="#2563eb"/>
-  <text x="363.0" y="545.0" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">Валидация формата,</text>
-  <text x="363.0" y="558.8" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">deskew, рамка фото и</text>
-  <text x="363.0" y="572.6" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">маскирование штампа</text>
+  <text x="363.0" y="543.0" font-size="10.4" fill="#0f172a" font-weight="600" text-anchor="middle">Валидация формата, deskew,</text>
+  <text x="363.0" y="556.5" font-size="10.4" fill="#0f172a" font-weight="600" text-anchor="middle">рамка фото и маскирование</text>
+  <text x="363.0" y="570.0" font-size="10.0" fill="#0f172a" font-weight="600" text-anchor="middle">(при mask_title_block=true)</text>
   <text x="359.0" y="595" font-size="9.4" fill="#0369a1" font-weight="700" text-anchor="middle">FR-01, FR-02 · NFR-02</text>
 <g filter="url(#shadow)">
   <polygon points="504,540 524,560 504,580 484,560" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
@@ -196,15 +196,15 @@
   <circle cx="810" cy="612" r="1.6" fill="#2563eb"/>
   <text x="891.0" y="625.0" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">Построение контуров</text>
   <text x="891.0" y="638.8" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">OpenCV (OUTER/INNER),</text>
-  <text x="891.0" y="652.6" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">замкнутость и ≥ 2 разм.</text>
+  <text x="891.0" y="652.6" font-size="10.8" fill="#0f172a" font-weight="600" text-anchor="middle">замкнутость и сверка разм.</text>
   <text x="887.0" y="675" font-size="9.4" fill="#0369a1" font-weight="700" text-anchor="middle">FR-04, FR-05</text>
 <g filter="url(#shadow)">
   <polygon points="1024,620 1044,640 1024,660 1004,640" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
   </g>
   <line x1="1018" y1="634" x2="1030" y2="646" stroke="#b45309" stroke-width="2.3" stroke-linecap="round"/>
   <line x1="1030" y1="634" x2="1018" y2="646" stroke="#b45309" stroke-width="2.3" stroke-linecap="round"/>
-  <text x="1036" y="604.0" font-size="10.0" fill="#92400e" font-weight="700" text-anchor="start">Замкнуто и</text>
-  <text x="1036" y="616.2" font-size="10.0" fill="#92400e" font-weight="700" text-anchor="start">≥ 2 разм.?</text>
+  <text x="1036" y="592.0" font-size="9.8" fill="#92400e" font-weight="700" text-anchor="start">Замкнуто, ≥ 2 разм.</text>
+  <text x="1036" y="604.5" font-size="9.8" fill="#92400e" font-weight="700" text-anchor="start">и расхожд. ≤ порога?</text>
 <g filter="url(#shadow)">
   <rect x="1124" y="502" width="184" height="76" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
   </g>
@@ -289,8 +289,9 @@
 <path d="M 772 640 L 794 640" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#arrow)"/>
 <path d="M 978 640 L 1002 640" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#arrow)"/>
 <path d="M 1024 619 L 1024 434 L 919 434 L 919 372" fill="none" stroke="#b45309" stroke-width="1.7" marker-end="url(#arrow-amber)"/>
-  <rect x="874.0" y="494.0" width="120.0" height="15" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
-  <text x="934" y="505.0" font-size="10" fill="#b45309" font-weight="700" text-anchor="middle">Нет (NEEDS_REVIEW)</text>
+  <rect x="816.0" y="492.0" width="200.0" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="916" y="504.0" font-size="9.8" fill="#b45309" font-weight="700" text-anchor="middle">Нет: &lt; 2 разм., расхожд. &gt; порога</text>
+  <text x="916" y="516.5" font-size="9.8" fill="#b45309" font-weight="700" text-anchor="middle">или дефект (NEEDS_REVIEW)</text>
 <path d="M 1024 661 L 1024 668 L 1122 668" fill="none" stroke="#15803d" stroke-width="1.7" marker-end="url(#arrow-green)"/>
   <rect x="1020.0" y="682.0" width="96.0" height="15" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
   <text x="1068" y="693.0" font-size="10" fill="#15803d" font-weight="700" text-anchor="middle">Да (COMPLETED)</text>
@@ -330,6 +331,6 @@
 <rect x="52" y="917" width="18" height="18" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
 <text x="78" y="930" font-size="11.2" fill="#1e3a8a" font-weight="700">Микросервисный этап (CV/DXF)</text>
 <rect x="285" y="917" width="18" height="18" rx="4" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
-<text x="311" y="930" font-size="11.2" fill="#166534" font-weight="700">Облачный VLM API (после маскирования штампа)</text>
-<text x="612" y="930" font-size="11.2" fill="#1e293b">Итог перехода: каналы Desktop и REST API разведены; штамп маскируется до облака; шлюз «Контур ОК?» защищает ЧПУ.</text>
+<text x="311" y="930" font-size="11.2" fill="#166534" font-weight="700">Облачный VLM API (TLS 1.2+; маска по политике)</text>
+<text x="635" y="930" font-size="11.0" fill="#1e293b">Итог: каналы Desktop/API разведены; при mask_title_block=false отправка без маски с аудитом; «Контур ОК?» защищает ЧПУ.</text>
 </svg>
